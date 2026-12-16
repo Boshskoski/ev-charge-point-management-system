@@ -1,24 +1,21 @@
 import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
+import { provideIonicAngular } from '@ionic/angular';
 import { App } from './app';
 
 describe('App', () => {
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [App],
-    })
-      .compileComponents();
-  });
+  function setup() {
+    TestBed.configureTestingModule({ providers: [provideRouter([]), provideIonicAngular({})] });
+    const element = TestBed.createComponent(App).nativeElement as HTMLElement;
 
-  it('should create the app', () => {
-    const fixture = TestBed.createComponent(App);
-    const app = fixture.componentInstance;
-    expect(app).toBeTruthy();
-  });
+    const routerOutlet = () => element.querySelector('ion-app ion-router-outlet');
 
-  it('should render title', async () => {
-    const fixture = TestBed.createComponent(App);
-    await fixture.whenStable();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, ev-charge-point-management-system');
+    return { routerOutlet };
+  }
+
+  it('renders the Ionic shell with a router outlet', () => {
+    const { routerOutlet } = setup();
+
+    expect(routerOutlet()).not.toBeNull();
   });
 });

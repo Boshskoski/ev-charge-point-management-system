@@ -1,0 +1,37 @@
+<header class="panel-header">
+  @if (station().operatorLogoUrl) {
+    <img
+      class="panel-header__logo"
+      [src]="station().operatorLogoUrl"
+      alt="{{ station().operatorName }} logo"
+      width="44"
+      height="44"
+    />
+  }
+  <div class="panel-header__title">
+    <h2>{{ station().name }}</h2>
+    <p>{{ station().operatorName }}</p>
+  </div>
+</header>
+
+@let address = station() | addressLine;
+<a
+  class="panel-address"
+  target="_blank"
+  rel="noopener noreferrer"
+  [href]="station() | directionsHref"
+  [attr.aria-label]="'Directions to ' + address"
+  [title]="'Directions to ' + address"
+>
+  {{ address }}&nbsp;<ion-icon class="panel-address__icon" name="navigate" aria-hidden="true" />
+</a>
+@if (origin(); as origin) {
+  <p class="panel-distance">{{ station() | distanceLabel: origin }}</p>
+}
+
+<div class="panel-chips">
+  <ion-chip [color]="station().isOpen ? 'success' : 'medium'">
+    {{ station().isOpen ? 'Open' : 'Closed' }}
+  </ion-chip>
+  <ion-chip color="primary">{{ station().chargingStationType | stationTypeLabel }}</ion-chip>
+</div>

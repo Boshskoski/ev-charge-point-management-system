@@ -1,0 +1,11 @@
+@media (pointer: coarse) {
+  ion-button:not(.in-toolbar) {
+    height: 2.75rem;
+    min-width: 2.75rem;
+  }
+
+  ion-fab-button.fab-button-small {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+}

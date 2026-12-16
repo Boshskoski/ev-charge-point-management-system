@@ -1,0 +1,1280 @@
+{
+  "result": [
+    {
+      "id": 34684,
+      "name": "Ullernbyggene",
+      "address": "Silurveien 42",
+      "postCode": "0380",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.933706,
+      "longitude": 10.657575,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 29,
+      "occupiedBoxes": 3,
+      "offlineBoxes": 0,
+      "totalBoxes": 32,
+      "connectors": [
+        {
+          "amount": 32,
+          "available": 29,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 31841,
+      "name": "Søndre Huseby Nedre Garasjelag",
+      "address": "Sondrevegen 2C",
+      "postCode": "0378",
+      "town": "OSLO",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.935715,
+      "longitude": 10.66062,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 50,
+      "occupiedBoxes": 6,
+      "offlineBoxes": 1,
+      "totalBoxes": 57,
+      "connectors": [
+        {
+          "amount": 57,
+          "available": 50,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 31910,
+      "name": "Ullernbakken Boligsameie Gjesteparkering",
+      "address": "Myrhaugen 25",
+      "postCode": "0752",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.938824,
+      "longitude": 10.644276,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 3,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 3,
+      "connectors": [
+        {
+          "amount": 3,
+          "available": 3,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 31919,
+      "name": "Røa Boligsameie (Gjest)",
+      "address": "Porfyrveien 1",
+      "postCode": "0753",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.942059,
+      "longitude": 10.648831,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 3,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 3,
+      "connectors": [
+        {
+          "amount": 3,
+          "available": 3,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 34831,
+      "name": "Sollerud Borettslag",
+      "address": "Jonas Dahls vei 39",
+      "postCode": "0283",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.921576,
+      "longitude": 10.642157,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 4,
+      "occupiedBoxes": 2,
+      "offlineBoxes": 0,
+      "totalBoxes": 6,
+      "connectors": [
+        {
+          "amount": 6,
+          "available": 4,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 33858,
+      "name": "Skøyen Atrium 2, K1 og K2",
+      "address": "Askekroken 11",
+      "postCode": "0277",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.922627,
+      "longitude": 10.682958,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 2,
+      "occupiedBoxes": 2,
+      "offlineBoxes": 0,
+      "totalBoxes": 4,
+      "connectors": [
+        {
+          "amount": 4,
+          "available": 2,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Nordic",
+      "operatorLogoUrl": "mock/logos/example-nordic.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 34795,
+      "name": "Skøyen Atrium 1 / P3",
+      "address": "Askekroken 11",
+      "postCode": "0277",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.922627,
+      "longitude": 10.682958,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 5,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 5,
+      "connectors": [
+        {
+          "amount": 5,
+          "available": 5,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Nordic",
+      "operatorLogoUrl": "mock/logos/example-nordic.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 33835,
+      "name": "Skøyen Atrium 1 / P2",
+      "address": "Askekroken 7",
+      "postCode": "0277",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.922402,
+      "longitude": 10.682846,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 10,
+      "occupiedBoxes": 3,
+      "offlineBoxes": 0,
+      "totalBoxes": 13,
+      "connectors": [
+        {
+          "amount": 13,
+          "available": 10,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Nordic",
+      "operatorLogoUrl": "mock/logos/example-nordic.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 33910,
+      "name": "Skøyen Atrium 3",
+      "address": "Drammensveien 147",
+      "postCode": "0277",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.922154,
+      "longitude": 10.684212,
+      "kWhMin": 7.4,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 49,
+      "occupiedBoxes": 8,
+      "offlineBoxes": 0,
+      "totalBoxes": 57,
+      "connectors": [
+        {
+          "amount": 57,
+          "available": 49,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Nordic",
+      "operatorLogoUrl": "mock/logos/example-nordic.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 34274,
+      "name": "Lybekkveien 39B",
+      "address": "Lybekkveien 39B",
+      "postCode": "0770",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.948301,
+      "longitude": 10.662484,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 2,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 2,
+      "connectors": [
+        {
+          "amount": 2,
+          "available": 2,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 34284,
+      "name": "Lybekkveien 37A-39A",
+      "address": "Lybekkveien 37A-39A",
+      "postCode": "0770",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.948517,
+      "longitude": 10.662946,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 14,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 14,
+      "connectors": [
+        {
+          "amount": 14,
+          "available": 14,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "HomeCharger"
+    },
+    {
+      "id": 34285,
+      "name": "Lybekkveien 37B",
+      "address": "Lybekkveien 37B",
+      "postCode": "0770",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.948607,
+      "longitude": 10.662278,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 2,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 2,
+      "connectors": [
+        {
+          "amount": 2,
+          "available": 2,
+          "cpConnectorTypeId": 6,
+          "name": "CHAdeMO"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 34286,
+      "name": "Lybekkveien 35B",
+      "address": "Lybekkveien 35B",
+      "postCode": "0770",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.949022,
+      "longitude": 10.662039,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 2,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 2,
+      "connectors": [
+        {
+          "amount": 2,
+          "available": 2,
+          "cpConnectorTypeId": 7,
+          "name": "CCS2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 34287,
+      "name": "Lybekkveien 33B",
+      "address": "Lybekkveien 33B",
+      "postCode": "0770",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.949418,
+      "longitude": 10.66167,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 2,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 2,
+      "connectors": [
+        {
+          "amount": 2,
+          "available": 2,
+          "cpConnectorTypeId": 7,
+          "name": "CCS2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 30368,
+      "name": "CC Vest - P-hus vest",
+      "address": "Lilleakerveien 16",
+      "postCode": "0283",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.917998,
+      "longitude": 10.63463,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 4,
+      "occupiedBoxes": 1,
+      "offlineBoxes": 0,
+      "totalBoxes": 5,
+      "connectors": [
+        {
+          "amount": 5,
+          "available": 4,
+          "cpConnectorTypeId": 7,
+          "name": "CCS2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "Public"
+    },
+    {
+      "id": 30308,
+      "name": "CC Vest - P-hus øst",
+      "address": "Lilleakerveien 16",
+      "postCode": "0283",
+      "town": "Oslo",
+      "stateOrProvince": null,
+      "country": "Norway",
+      "latitude": 59.916677,
+      "longitude": 10.636726,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 5,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 5,
+      "connectors": [
+        {
+          "amount": 5,
+          "available": 5,
+          "cpConnectorTypeId": 7,
+          "name": "CCS2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "Public"
+    },
+    {
+      "id": 30306,
+      "name": "Lilleakerveien 2",
+      "address": "Lilleakerveien 2",
+      "postCode": "0283",
+      "town": "Oslo",
+      "stateOrProvince": null,
+      "country": "Norway",
+      "latitude": 59.915269,
+      "longitude": 10.638568,
+      "kWhMin": 18,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 56,
+      "occupiedBoxes": 37,
+      "offlineBoxes": 0,
+      "totalBoxes": 93,
+      "connectors": [
+        {
+          "amount": 93,
+          "available": 56,
+          "cpConnectorTypeId": 7,
+          "name": "CCS2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 35053,
+      "name": "Ladeanlegg P-bro - Lilleakerveien 9",
+      "address": "Lilleakerveien 9",
+      "postCode": "0283",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.915641,
+      "longitude": 10.636522,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 6,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 6,
+      "connectors": [
+        {
+          "amount": 6,
+          "available": 6,
+          "cpConnectorTypeId": 7,
+          "name": "CCS2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "Public"
+    },
+    {
+      "id": 35460,
+      "name": "Drammensveien",
+      "address": "Drammensveien 108B",
+      "postCode": "0273",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.917329,
+      "longitude": 10.694139,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 0,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 1,
+      "totalBoxes": 1,
+      "connectors": [
+        {
+          "amount": 1,
+          "available": 0,
+          "cpConnectorTypeId": 7,
+          "name": "CCS2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "Public"
+    },
+    {
+      "id": 31984,
+      "name": "Ladegjerdet",
+      "address": "Frøyas gate 15",
+      "postCode": "0273",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.916763,
+      "longitude": 10.693517,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 3,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 6,
+      "totalBoxes": 9,
+      "connectors": [
+        {
+          "amount": 9,
+          "available": 3,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 34228,
+      "name": "Bergehus Gjesteparkering",
+      "address": "Frøyas gate 15",
+      "postCode": "0273",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.916763,
+      "longitude": 10.693517,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 1,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 1,
+      "connectors": [
+        {
+          "amount": 1,
+          "available": 1,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 34711,
+      "name": "AL Østerås - Fururabben",
+      "address": "Fururabben 8",
+      "postCode": "1361",
+      "town": "Østerås",
+      "stateOrProvince": "Akershus",
+      "country": "Norway",
+      "latitude": 59.940069,
+      "longitude": 10.61185,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 19,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 19,
+      "connectors": [
+        {
+          "amount": 19,
+          "available": 19,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 34709,
+      "name": "AL Østerås - Eiksveien",
+      "address": "Eiksveien 90c",
+      "postCode": "1361",
+      "town": "Østerås",
+      "stateOrProvince": "Akershus",
+      "country": "Norway",
+      "latitude": 59.94133,
+      "longitude": 10.612444,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 19,
+      "occupiedBoxes": 3,
+      "offlineBoxes": 0,
+      "totalBoxes": 22,
+      "connectors": [
+        {
+          "amount": 22,
+          "available": 19,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 31824,
+      "name": "Storebrand AS",
+      "address": "Professor Kohts vei 9",
+      "postCode": "1366",
+      "town": "Lysaker",
+      "stateOrProvince": "Akershus",
+      "country": "Norway",
+      "latitude": 59.911136,
+      "longitude": 10.629536,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 8,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 8,
+      "connectors": [
+        {
+          "amount": 8,
+          "available": 8,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "Public"
+    },
+    {
+      "id": 32692,
+      "name": "Forskningsveien 1 (SINTEF)",
+      "address": "Forskningsveien 1",
+      "postCode": "0373",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.945106,
+      "longitude": 10.712204,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 4,
+      "occupiedBoxes": 2,
+      "offlineBoxes": 0,
+      "totalBoxes": 6,
+      "connectors": [
+        {
+          "amount": 6,
+          "available": 4,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 32691,
+      "name": "Børrestueveien 3",
+      "address": "Børrestuveien 3",
+      "postCode": "0373",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.944357,
+      "longitude": 10.712982,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 0,
+      "occupiedBoxes": 8,
+      "offlineBoxes": 0,
+      "totalBoxes": 8,
+      "connectors": [
+        {
+          "amount": 8,
+          "available": 0,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 34710,
+      "name": "AL Østerås - Ovenbakken",
+      "address": "Ovenbakken",
+      "postCode": "1361",
+      "town": "Østerås",
+      "stateOrProvince": "Akershus",
+      "country": "Norway",
+      "latitude": 59.94297,
+      "longitude": 10.608049,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 16,
+      "occupiedBoxes": 2,
+      "offlineBoxes": 0,
+      "totalBoxes": 18,
+      "connectors": [
+        {
+          "amount": 18,
+          "available": 16,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 34801,
+      "name": "Fredrik Stangs Gate 11-13",
+      "address": "Frederik Stangs gate 11-13",
+      "postCode": "0264",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.914741,
+      "longitude": 10.709269,
+      "kWhMin": 2.1,
+      "kWhMax": 2.1,
+      "isOpen": true,
+      "availableBoxes": 2,
+      "occupiedBoxes": 2,
+      "offlineBoxes": 0,
+      "totalBoxes": 4,
+      "connectors": [
+        {
+          "amount": 4,
+          "available": 2,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Nordic",
+      "operatorLogoUrl": "mock/logos/example-nordic.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 30704,
+      "name": "Østeråstoppen Borettslag",
+      "address": "Otto Ruges vei 92",
+      "postCode": "1361",
+      "town": "Østerås",
+      "stateOrProvince": "Akershus",
+      "country": "Norway",
+      "latitude": 59.94246,
+      "longitude": 10.604428,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 4,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 4,
+      "connectors": [
+        {
+          "amount": 4,
+          "available": 4,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 32604,
+      "name": "Boligsameiet Gabelsgate 27",
+      "address": "Gabels gate 27A",
+      "postCode": "0272",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.915124,
+      "longitude": 10.711292,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 6,
+      "occupiedBoxes": 1,
+      "offlineBoxes": 0,
+      "totalBoxes": 7,
+      "connectors": [
+        {
+          "amount": 7,
+          "available": 6,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 35215,
+      "name": "UIO ladeanlegg Villa Eika",
+      "address": "Villa Eika",
+      "postCode": "0313",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.939516,
+      "longitude": 10.720385,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 4,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 4,
+      "connectors": [
+        {
+          "amount": 4,
+          "available": 4,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Nordic",
+      "operatorLogoUrl": "mock/logos/example-nordic.svg",
+      "chargingStationType": "Public"
+    },
+    {
+      "id": 32531,
+      "name": "Philip Pedersensvei 20",
+      "address": "Philip Pedersens vei 20",
+      "postCode": "1366",
+      "town": "Lysaker",
+      "stateOrProvince": "Viken",
+      "country": "Norway",
+      "latitude": 59.908107,
+      "longitude": 10.619625,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 17,
+      "occupiedBoxes": 3,
+      "offlineBoxes": 0,
+      "totalBoxes": 20,
+      "connectors": [
+        {
+          "amount": 20,
+          "available": 17,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 34949,
+      "name": "Fornebuveien 80 - Radisson",
+      "address": "Fornebuveien 80",
+      "postCode": "1366",
+      "town": "Lysaker",
+      "stateOrProvince": "Akershus",
+      "country": "Norway",
+      "latitude": 59.903657,
+      "longitude": 10.631776,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 6,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 6,
+      "connectors": [
+        {
+          "amount": 6,
+          "available": 6,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Nordic",
+      "operatorLogoUrl": "mock/logos/example-nordic.svg",
+      "chargingStationType": "Public"
+    },
+    {
+      "id": 35764,
+      "name": "Grini Næringspark 3",
+      "address": "Grini Næringspark 3",
+      "postCode": "1332",
+      "town": "Østerås",
+      "stateOrProvince": "Akershus",
+      "country": "Norway",
+      "latitude": 59.945763,
+      "longitude": 10.599289,
+      "kWhMin": 10,
+      "kWhMax": 10,
+      "isOpen": true,
+      "availableBoxes": 1,
+      "occupiedBoxes": 0,
+      "offlineBoxes": 0,
+      "totalBoxes": 1,
+      "connectors": [
+        {
+          "amount": 1,
+          "available": 1,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 31990,
+      "name": "Himstadplassen - Olaf Bulls Vei 14",
+      "address": "Olaf Bulls vei 14",
+      "postCode": "0765",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.966105,
+      "longitude": 10.644016,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 9,
+      "occupiedBoxes": 2,
+      "offlineBoxes": 2,
+      "totalBoxes": 13,
+      "connectors": [
+        {
+          "amount": 13,
+          "available": 9,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 32315,
+      "name": "Grini Næringspark 4b",
+      "address": "Grini Næringspark 4B",
+      "postCode": "1361",
+      "town": "Østerås",
+      "stateOrProvince": "Viken",
+      "country": "Norway",
+      "latitude": 59.946876,
+      "longitude": 10.597524,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 2,
+      "occupiedBoxes": 1,
+      "offlineBoxes": 0,
+      "totalBoxes": 3,
+      "connectors": [
+        {
+          "amount": 3,
+          "available": 2,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 31993,
+      "name": "Himstadplassen - Olaf Bulls vei 18c",
+      "address": "Olaf Bulls vei 18",
+      "postCode": "0765",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.966594,
+      "longitude": 10.643703,
+      "kWhMin": 7.4,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 28,
+      "occupiedBoxes": 4,
+      "offlineBoxes": 0,
+      "totalBoxes": 32,
+      "connectors": [
+        {
+          "amount": 32,
+          "available": 28,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 33270,
+      "name": "Hosle Sameie",
+      "address": "Prost Christies vei",
+      "postCode": "1362",
+      "town": "Hosle",
+      "stateOrProvince": "Viken",
+      "country": "Norway",
+      "latitude": 59.933332,
+      "longitude": 10.589932,
+      "kWhMin": 12.7,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 53,
+      "occupiedBoxes": 2,
+      "offlineBoxes": 1,
+      "totalBoxes": 56,
+      "connectors": [
+        {
+          "amount": 56,
+          "available": 53,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "PrivateParking"
+    },
+    {
+      "id": 31992,
+      "name": "Himstadplassen - Olaf Bulls vei 24",
+      "address": "Olaf Bulls vei 24",
+      "postCode": "0765",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.967001,
+      "longitude": 10.644218,
+      "kWhMin": 7.4,
+      "kWhMax": 12.7,
+      "isOpen": true,
+      "availableBoxes": 20,
+      "occupiedBoxes": 1,
+      "offlineBoxes": 0,
+      "totalBoxes": 21,
+      "connectors": [
+        {
+          "amount": 21,
+          "available": 20,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 31844,
+      "name": "Hoslemarka BRL 15",
+      "address": "Grevlingåsen 15",
+      "postCode": "1362",
+      "town": "Hosle",
+      "stateOrProvince": "Viken",
+      "country": "Norway",
+      "latitude": 59.939428,
+      "longitude": 10.589868,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 3,
+      "occupiedBoxes": 3,
+      "offlineBoxes": 0,
+      "totalBoxes": 6,
+      "connectors": [
+        {
+          "amount": 6,
+          "available": 3,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 31843,
+      "name": "Hoslemarka BRL 7-9",
+      "address": "Grevlingåsen 9",
+      "postCode": "",
+      "town": "",
+      "stateOrProvince": "Viken",
+      "country": "Norway",
+      "latitude": 59.938027,
+      "longitude": 10.58754,
+      "kWhMin": 7.4,
+      "kWhMax": 7.4,
+      "isOpen": true,
+      "availableBoxes": 0,
+      "occupiedBoxes": 2,
+      "offlineBoxes": 4,
+      "totalBoxes": 6,
+      "connectors": [
+        {
+          "amount": 6,
+          "available": 0,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 31803,
+      "name": "Ørneveien Sameie",
+      "address": "Ørneveien 60A",
+      "postCode": "1357",
+      "town": "Bekkestua",
+      "stateOrProvince": "Akershus",
+      "country": "Norway",
+      "latitude": 59.928064,
+      "longitude": 10.586759,
+      "kWhMin": 5.5,
+      "kWhMax": 7.4,
+      "isOpen": false,
+      "availableBoxes": 3,
+      "occupiedBoxes": 1,
+      "offlineBoxes": 0,
+      "totalBoxes": 4,
+      "connectors": [
+        {
+          "amount": 4,
+          "available": 3,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 30693,
+      "name": "Storebrand - Filipstad Brygge - Kjeller",
+      "address": "Filipstad Brygge 1",
+      "postCode": "0252",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.910201,
+      "longitude": 10.722802,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 19,
+      "occupiedBoxes": 1,
+      "offlineBoxes": 1,
+      "totalBoxes": 21,
+      "connectors": [
+        {
+          "amount": 21,
+          "available": 19,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "ApartmentBuilding"
+    },
+    {
+      "id": 30694,
+      "name": "Storebrand - Filipstad brygge Mezanin",
+      "address": "Filipstad Brygge 1",
+      "postCode": "0252",
+      "town": "Oslo",
+      "stateOrProvince": "Oslo",
+      "country": "Norway",
+      "latitude": 59.910201,
+      "longitude": 10.722802,
+      "kWhMin": 22.2,
+      "kWhMax": 22.2,
+      "isOpen": true,
+      "availableBoxes": 13,
+      "occupiedBoxes": 8,
+      "offlineBoxes": 0,
+      "totalBoxes": 21,
+      "connectors": [
+        {
+          "amount": 21,
+          "available": 13,
+          "cpConnectorTypeId": 4,
+          "name": "Type - 2"
+        }
+      ],
+      "operatorName": "Example Charging",
+      "operatorLogoUrl": "mock/logos/example-charging.svg",
+      "chargingStationType": "Public"
+    }
+  ]
+}
