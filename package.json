@@ -6,7 +6,9 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "test:ci": "ng test --no-watch --headless",
+    "lint": "ng lint"
   },
   "private": true,
   "packageManager": "npm@11.19.1",
@@ -17,6 +19,9 @@
     "@angular/forms": "^22.1.0",
     "@angular/platform-browser": "^22.1.0",
     "@angular/router": "^22.1.0",
+    "@ionic/angular": "^9.0.6",
+    "@maplibre/ngx-maplibre-gl": "^22.1.0",
+    "maplibre-gl": "^6.12.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
@@ -24,9 +29,26 @@
     "@angular/build": "^22.1.8",
     "@angular/cli": "^22.1.8",
     "@angular/compiler-cli": "^22.1.0",
-    "jsdom": "^28.0.0",
+    "@eslint/js": "^10.0.1",
+    "@ionic/angular-toolkit": "^13.0.0",
+    "@maplibre/maplibre-gl-style-spec": "^26.4.4",
+    "@types/geojson": "^7946.0.16",
+    "@vitest/browser-playwright": "^4.1.12",
+    "@vitest/coverage-v8": "^4.1.12",
+    "angular-eslint": "22.8.0",
+    "eslint": "^10.14.0",
+    "eslint-import-resolver-typescript": "^4.4.6",
+    "eslint-plugin-boundaries": "^7.4.5",
+    "playwright": "^1.65.1",
     "prettier": "^3.8.1",
     "typescript": "~6.0.2",
-    "vitest": "^4.0.8"
+    "typescript-eslint": "8.72.2",
+    "vitest": "^4.1.12"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "lmdb@3.5.6": true,
+    "@parcel/watcher@2.6.0": true,
+    "msgpackr-extract@3.0.4": true
   }
 }

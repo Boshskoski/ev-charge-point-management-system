@@ -1,0 +1,23 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title id="favorites-title">Favorites</ion-title>
+    <ion-buttons slot="end">
+      <ion-button
+        class="favorites-clear"
+        [disabled]="favoritesStore.count() === 0"
+        (click)="confirmOpen.set(true)"
+      >
+        Clear all
+      </ion-button>
+      <ng-content />
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-alert
+  header="Remove all favorites?"
+  message="All favorite stations and charge points will be removed. This cannot be undone."
+  [isOpen]="confirmOpen()"
+  [buttons]="confirmButtons"
+  (didDismiss)="confirmOpen.set(false)"
+/>

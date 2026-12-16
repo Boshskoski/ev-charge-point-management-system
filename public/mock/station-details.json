@@ -1,0 +1,112 @@
+{
+  "result": {
+    "summary": {
+      "pricingNow": {
+        "typeCostCharging": "PerkWh",
+        "chargingCostKWH": 0.5,
+        "costPriceVATPercentage": 25,
+        "currency": "NOK",
+        "startupCostPrice": 0.5
+      }
+    },
+    "supportInformation": {
+      "phoneNumber": "+47 000 00 000",
+      "supportEmail": "support@example.com",
+      "supportWebsite": "https://example.com",
+      "supportCustomerServiceUrl": "https://support.example.com"
+    },
+    "ownedByCompanyName": "Example Charging AS",
+    "chargingPoints": [
+      {
+        "id": 82387,
+        "name": "Zaptec Go",
+        "isOpen": true,
+        "currentStatus": "Preparing",
+        "maxKW": 22.17025033688163,
+        "volts": 400,
+        "connectorTypes": [
+          {
+            "cpConnectorTypeId": 4,
+            "name": "Type - 2"
+          }
+        ],
+        "chargerCode": "V10D"
+      },
+      {
+        "id": 67272,
+        "name": "Aura 1",
+        "isOpen": true,
+        "currentStatus": "Available",
+        "maxKW": 22.17025033688163,
+        "volts": 400,
+        "connectorTypes": [
+          {
+            "cpConnectorTypeId": 4,
+            "name": "Type - 2"
+          }
+        ],
+        "chargerCode": "YNYV"
+      },
+      {
+        "id": 82677,
+        "name": "Type - 2",
+        "isOpen": true,
+        "currentStatus": "Available",
+        "maxKW": 22.17025033688163,
+        "volts": 400,
+        "connectorTypes": [
+          {
+            "cpConnectorTypeId": 4,
+            "name": "Type - 2"
+          }
+        ],
+        "chargerCode": "PRM5"
+      },
+      {
+        "id": 67273,
+        "name": "Aura 2",
+        "isOpen": true,
+        "currentStatus": "Available",
+        "maxKW": 22.17025033688163,
+        "volts": 400,
+        "connectorTypes": [
+          {
+            "cpConnectorTypeId": 4,
+            "name": "Type - 2"
+          }
+        ],
+        "chargerCode": "0XHC"
+      },
+      {
+        "id": 83277,
+        "name": "Dawn demo",
+        "isOpen": true,
+        "currentStatus": "Available",
+        "maxKW": 22.17025033688163,
+        "volts": 400,
+        "connectorTypes": [
+          {
+            "cpConnectorTypeId": 4,
+            "name": "Type - 2"
+          }
+        ],
+        "chargerCode": "Q2XR"
+      },
+      {
+        "id": 85678,
+        "name": "Schneider WB",
+        "isOpen": true,
+        "currentStatus": "Available",
+        "maxKW": 22.17025033688163,
+        "volts": 400,
+        "connectorTypes": [
+          {
+            "cpConnectorTypeId": 4,
+            "name": "Type - 2"
+          }
+        ],
+        "chargerCode": "WZGX"
+      }
+    ]
+  }
+}

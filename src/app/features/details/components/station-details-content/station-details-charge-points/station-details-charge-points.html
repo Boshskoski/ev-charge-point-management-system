@@ -1,0 +1,49 @@
+<section aria-labelledby="charge-points-heading">
+  <h3 id="charge-points-heading">Charge points ({{ chargePoints().length }})</h3>
+  @if (!chargePoints().length) {
+    <p class="empty">No charge points are reported for this station.</p>
+  } @else {
+    <ul class="charge-points">
+      @for (point of chargePoints(); track point.chargePointId) {
+        @let favorite = favoriteIds().has(point.chargePointId);
+        <li class="charge-point">
+          <span class="charge-point__name">{{ point.name }}</span>
+          <div class="charge-point__status">
+            <ion-chip [color]="point.currentStatus | chargePointStatusColor">
+              {{ point.currentStatus }}
+            </ion-chip>
+            <ion-button
+              class="charge-point__favorite"
+              fill="clear"
+              size="small"
+              [color]="favorite ? 'danger' : 'medium'"
+              [attr.aria-pressed]="favorite"
+              [attr.aria-label]="point.name | favoriteLabel: favorite"
+              (click)="favoriteToggled.emit(point)"
+            >
+              <ion-icon
+                slot="icon-only"
+                [name]="favorite ? 'heart' : 'heart-outline'"
+                aria-hidden="true"
+              />
+            </ion-button>
+          </div>
+          <p class="charge-point__meta muted">
+            @if (showConnectorTypes()) {
+              @for (connector of point.connectorTypes; track connector.cpConnectorTypeId) {
+                {{ connector.name }} ·
+              }
+            }
+            {{ point.maxKW | number: '1.0-1' }} kW · {{ point.volts }} V ·
+            <span title="Charger code">{{ point.chargerCode }}</span>
+          </p>
+          @if (!point.isOpen) {
+            <div class="charge-point__flags">
+              <ion-chip color="medium">Closed</ion-chip>
+            </div>
+          }
+        </li>
+      }
+    </ul>
+  }
+</section>

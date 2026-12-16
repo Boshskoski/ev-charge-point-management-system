@@ -1,0 +1,15 @@
+:host {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+  z-index: 1;
+  display: flex;
+}
+
+.panel-favorite ion-icon {
+  transition: transform 150ms ease-out;
+}
+
+.panel-favorite--active ion-icon {
+  transform: scale(1.2);
+}

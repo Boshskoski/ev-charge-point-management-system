@@ -1,0 +1,119 @@
+<app-page-header heading="EV Charging Stations">
+  @if (viewport.isMobileScreen()) {
+    <ion-toolbar>
+      <app-address-search />
+    </ion-toolbar>
+  } @else {
+    <app-address-search headerContent class="map-page__search" compact />
+  }
+  <app-toolbar-panel-button
+    headerActions
+    label="Favorites"
+    icon="heart"
+    countLabel="saved"
+    badgeColor="danger"
+    [triggerId]="favoritesTriggerId"
+    [count]="favoritesStore.count()"
+    [expanded]="mapPageStore.isPanelOpen('favorites')"
+    (pressed)="togglePanel('favorites')"
+  />
+  <app-toolbar-panel-button
+    headerActions
+    label="Filters"
+    icon="funnel"
+    countLabel="active"
+    badgeColor="success"
+    [triggerId]="filtersTriggerId"
+    [count]="filtersStore.activeFilterCount()"
+    [expanded]="mapPageStore.isPanelOpen('filters')"
+    (pressed)="togglePanel('filters')"
+  />
+</app-page-header>
+
+<ion-content [scrollY]="false">
+  <app-station-map
+    [stations]="filteredStations()"
+    [searchPlace]="searchStore.selectedPlace()"
+    [userPosition]="locationStore.position()"
+    [focus]="mapPageStore.focus()"
+    [selectedStationId]="detailsStore.selectedStationId()"
+    [favoriteStationIds]="favoritesStore.stationIds()"
+    [overlayInsets]="detailsLayout.insets()"
+    (stationSelected)="selectStation($event)"
+    (backgroundClicked)="closePanels()"
+  />
+
+  <app-locate-button slot="fixed" />
+
+  <app-map-status
+    slot="fixed"
+    [stationsStatus]="stationsStore.status()"
+    [stationCount]="stationsStore.stations().length"
+    [matchCount]="filteredStations().length"
+    [detailsLoading]="detailsStore.status() === 'loading'"
+    [style.padding-left.px]="detailsView() ? detailsLayout.insets().left : 0"
+    (retry)="stationsStore.reload()"
+    (clearFilters)="filtersStore.clearFilters()"
+  />
+
+  @defer (when detailsStore.selectedStationId(); prefetch on idle) {
+    @if (viewport.isMobileScreen()) {
+      <app-station-details-mobile
+        [view]="detailsView()"
+        [favoriteStationIdSet]="favoritesStore.stationIdSet()"
+        [favoriteChargePoints]="favoritesStore.chargePoints()"
+        (stationFavoriteToggled)="favoritesStore.toggleStation($event)"
+        (chargePointFavoriteToggled)="toggleChargePointFavorite($event)"
+      />
+    } @else {
+      <app-station-details-desktop
+        slot="fixed"
+        [view]="detailsView()"
+        [favoriteStationIdSet]="favoritesStore.stationIdSet()"
+        [favoriteChargePoints]="favoritesStore.chargePoints()"
+        (stationFavoriteToggled)="favoritesStore.toggleStation($event)"
+        (chargePointFavoriteToggled)="toggleChargePointFavorite($event)"
+      />
+    }
+  }
+
+  @defer (when locationStore.error(); prefetch on idle) {
+    <app-location-error-toast />
+  }
+
+  @defer (when searchStore.panelOpen(); prefetch on idle) {
+    <app-address-search-results />
+  }
+
+  @defer (when mapPageStore.isPanelOpen('favorites'); prefetch on idle) {
+    @if (viewport.isMobileScreen()) {
+      <app-favorites-mobile
+        [open]="mapPageStore.isPanelOpen('favorites')"
+        (openChange)="mapPageStore.setPanelOpen('favorites', $event)"
+        (stationSelected)="showStation($event)"
+      />
+    } @else {
+      <app-favorites-desktop
+        [open]="mapPageStore.isPanelOpen('favorites')"
+        (openChange)="mapPageStore.setPanelOpen('favorites', $event)"
+        (stationSelected)="showStation($event)"
+      />
+    }
+  }
+
+  @defer (when mapPageStore.isPanelOpen('filters'); prefetch on idle) {
+    @if (viewport.isMobileScreen()) {
+      <app-filters-mobile
+        [open]="mapPageStore.isPanelOpen('filters')"
+        [matchCount]="filteredStations().length"
+        (openChange)="mapPageStore.setPanelOpen('filters', $event)"
+      />
+    } @else {
+      <app-filters-desktop
+        [open]="mapPageStore.isPanelOpen('filters')"
+        [matchCount]="filteredStations().length"
+        (openChange)="mapPageStore.setPanelOpen('filters', $event)"
+      />
+    }
+  }
+</ion-content>
